@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup Tampilan Baru — Bisi Online</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{brand:{50:'#eff6ff',100:'#dbeafe',600:'#2563eb',700:'#1d4ed8'},accent:'#f97316'},fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<style>.navlink.active{background:#2563eb;color:#fff;font-weight:600}.page{display:none}.page.on{display:block}</style>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans">
+<div class="flex min-h-screen">
+<aside class="hidden lg:flex w-64 flex-col bg-blue-950 text-blue-100 shrink-0 sticky top-0 h-screen overflow-y-auto">
+  <div class="px-5 py-5"><div class="text-white font-bold text-lg">Bisi Online</div><div class="text-xs text-blue-300">Panel Admin · Program Belajar Islam</div></div>
+  <nav class="px-3 pb-6 text-sm space-y-4" id="nav">
+    <div><a data-page="dasbor" class="navlink active block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">▦ Dasbor</a></div>
+    <div><div class="px-3 pb-1 text-[11px] uppercase tracking-wider text-blue-400">Operasional Harian</div>
+      <a data-page="jadwal" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">📅 Jadwal Belajar</a>
+      <a data-page="linkhari" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🔗 Link Materi Harian</a>
+      <a data-page="jadwalujian" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">📝 Jadwal Ujian</a>
+      <a data-page="ujian" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🏆 Hasil Ujian</a>
+      <a data-page="sertifikat" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🎓 Sertifikat Peserta</a></div>
+    <div><div class="px-3 pb-1 text-[11px] uppercase tracking-wider text-blue-400">Program &amp; Peserta</div>
+      <a data-page="gelombang" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🌊 Gelombang</a>
+      <a data-page="kelas" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🏫 Kelas - Angkatan</a>
+      <a data-page="peserta" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">👥 Peserta</a>
+      <a data-page="grup" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">👪 Grup</a>
+      <a data-page="struktur" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🗺 Struktur</a></div>
+    <div><div class="px-3 pb-1 text-[11px] uppercase tracking-wider text-blue-400">Kurikulum</div>
+      <a data-page="roadmap" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🧭 Roadmap</a>
+      <a data-page="materi" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">📚 Materi</a>
+      <a data-page="materi" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🏷 Kategori Materi</a>
+      <a data-page="jenisujian" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">❓ Jenis Ujian</a></div>
+    <div><div class="px-3 pb-1 text-[11px] uppercase tracking-wider text-blue-400">Member Premium</div>
+      <a data-page="premium" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">💳 Langganan &amp; Pembayaran</a>
+      <a data-page="klaim" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">📦 Klaim &amp; Pengiriman Buku</a>
+      <a data-page="paket" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">⭐ Paket Premium</a>
+      <a data-page="buku" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">📖 Buku Gratis · Ebook</a></div>
+    <div><div class="px-3 pb-1 text-[11px] uppercase tracking-wider text-blue-400">Sistem &amp; Pengaturan</div>
+      <a data-page="pengaturan" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">⚙ Pengaturan</a>
+      <a data-page="banner" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">🖼 Banner · Halaman Info</a>
+      <a data-page="pantau" class="navlink block px-3 py-2 rounded-lg hover:bg-white/10 cursor-pointer">📨 Pantau Pengiriman <span class="ml-1 px-1.5 py-0.5 rounded-full bg-rose-500 text-white text-[10px] font-bold">gagal</span></a></div>
+  </nav>
+</aside>
+
+<main class="flex-1 p-4 md:p-8 min-w-0">
+<!-- DASBOR -->
+<section class="page on" id="page-dasbor">
+  <h1 class="text-2xl font-bold">Dasbor</h1>
+  <p class="text-sm text-slate-500 mt-1">Mulai dari sini: apa yang perlu dikerjakan hari ini, lalu ringkasan program.</p>
+
+  <h2 class="font-bold mt-6 mb-3">⚠ Perlu perhatian hari ini</h2>
+  <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-4">
+    <div class="bg-white rounded-2xl border-l-4 border-brand-600 border border-slate-200 p-5"><div class="text-3xl font-bold">6</div><p class="text-sm text-slate-500 mt-1">Jadwal belajar hari ini &amp; besok</p><button class="mt-3 text-sm font-semibold text-brand-700 hover:underline" onclick="go('jadwal')">Lihat jadwal →</button></div>
+    <div class="bg-white rounded-2xl border-l-4 border-amber-500 border border-slate-200 p-5"><div class="text-3xl font-bold">2</div><p class="text-sm text-slate-500 mt-1">Ujian pekanan berlangsung pekan ini</p><button class="mt-3 text-sm font-semibold text-brand-700 hover:underline" onclick="go('ujian')">Lihat hasil ujian →</button></div>
+    <div class="bg-white rounded-2xl border-l-4 border-rose-500 border border-slate-200 p-5"><div class="text-3xl font-bold">12</div><p class="text-sm text-slate-500 mt-1">Email pengingat gagal terkirim</p><button class="mt-3 text-sm font-semibold text-brand-700 hover:underline">Coba kirim lagi →</button></div>
+    <div class="bg-white rounded-2xl border-l-4 border-emerald-500 border border-slate-200 p-5"><div class="text-3xl font-bold">Gel. 16</div><p class="text-sm text-slate-500 mt-1">Gelombang pendaftaran sedang berjalan · 11 peserta</p><button class="mt-3 text-sm font-semibold text-brand-700 hover:underline" onclick="go('gelombang')">Kelola gelombang →</button></div>
+  </div>
+
+  <div class="grid sm:grid-cols-3 gap-4 mt-6">
+    <div class="bg-white rounded-2xl border border-slate-200 p-5"><div class="text-sm text-slate-500">Total Peserta</div><div class="text-3xl font-bold mt-1">2.337</div><p class="text-xs text-emerald-600 font-semibold mt-1">▲ peserta baru tiap bulan · <a class="hover:underline cursor-pointer" onclick="go('peserta')">lihat peserta</a></p></div>
+    <div class="bg-white rounded-2xl border border-slate-200 p-5"><div class="text-sm text-slate-500">Materi</div><div class="text-3xl font-bold mt-1">31</div><p class="text-xs text-slate-500 mt-1">Aqidah · Fiqih · Manhaj · Adab · Al-Quran</p></div>
+    <div class="bg-white rounded-2xl border border-slate-200 p-5"><div class="text-sm text-slate-500">Kelas - Angkatan</div><div class="text-3xl font-bold mt-1">81</div><p class="text-xs text-slate-500 mt-1">Roadmap Wajib 19 materi · Struktur HASMI 3 materi</p></div>
+  </div>
+
+  <div class="flex flex-wrap gap-2 mt-6">
+    <span class="text-sm font-semibold py-2">Aksi cepat:</span>
+    <button class="px-4 py-2 rounded-lg bg-brand-600 text-white text-sm font-semibold" onclick="go('jadwal')">+ Buat Jadwal Belajar</button>
+    <button class="px-4 py-2 rounded-lg bg-white border border-slate-300 text-sm font-semibold">+ Buat Jadwal Ujian</button>
+    <button class="px-4 py-2 rounded-lg bg-white border border-slate-300 text-sm font-semibold" onclick="go('gelombang')">Buka Gelombang Baru</button>
+    <button class="px-4 py-2 rounded-lg bg-white border border-slate-300 text-sm font-semibold" onclick="go('premium')">Verifikasi Pembayaran</button>
+  </div>
+
+  <div class="grid lg:grid-cols-2 gap-4 mt-6">
+    <div class="bg-white rounded-2xl border border-slate-200 p-5"><h3 class="font-bold">Ujian pekanan yang dikerjakan per minggu</h3><div class="flex items-end gap-2 h-36 mt-4" id="chart1"></div><p class="text-xs text-slate-400 mt-2">12 minggu terakhir · arahkan kursor untuk angka</p></div>
+    <div class="bg-white rounded-2xl border border-slate-200 p-5"><h3 class="font-bold">Peserta baru per bulan (2026)</h3><div class="flex items-end gap-2 h-36 mt-4" id="chart2"></div><p class="text-xs text-slate-400 mt-2">Puncak sekitar 74 peserta pada Mei</p></div>
+  </div>
+</section>
+
+<!-- JADWAL BELAJAR -->
+<section class="page" id="page-jadwal">
+  <div class="flex flex-wrap justify-between gap-3"><div><h1 class="text-2xl font-bold">Jadwal Belajar</h1><p class="text-sm text-slate-500 mt-1">Jadwal pertemuan tiap kelas: yang berikutnya, yang sedang berjalan, dan yang selesai.</p></div>
+  <button class="px-4 py-2 rounded-lg bg-brand-600 text-white text-sm font-semibold h-fit">+ Buat Jadwal Belajar</button></div>
+  <div class="flex flex-wrap gap-2 mt-5" id="jadwalTabs">
+    <button data-s="semua" class="jtab px-4 py-2 rounded-full text-sm font-semibold">Semua</button>
+    <button data-s="Sekarang" class="jtab px-4 py-2 rounded-full text-sm font-semibold">Sekarang</button>
+    <button data-s="Berikutnya" class="jtab px-4 py-2 rounded-full text-sm font-semibold">Berikutnya</button>
+    <button data-s="Selesai" class="jtab px-4 py-2 rounded-full text-sm font-semibold">Selesai</button>
+  </div>
+  <div class="bg-white rounded-2xl border border-slate-200 mt-4 overflow-x-auto"><table class="w-full text-sm min-w-[760px]">
+    <thead><tr class="text-left text-xs uppercase tracking-wide text-slate-500 border-b bg-slate-50"><th class="px-4 py-3">Tanggal</th><th class="px-4 py-3">Materi</th><th class="px-4 py-3">Gelombang</th><th class="px-4 py-3 text-right">Peserta</th><th class="px-4 py-3">Status</th><th class="px-4 py-3">Aksi</th></tr></thead>
+    <tbody id="jadwalBody"></tbody></table></div>
+  <p class="text-xs text-slate-500 mt-3">Form buat jadwal memakai pencarian dengan konteks, mis. “BISI 1 — Pertemuan 3”, bukan daftar ratusan “Pertemuan 1” tanpa nama materi.</p>
+</section>
+
+<!-- GELOMBANG -->
+<section class="page" id="page-gelombang">
+  <div class="flex flex-wrap justify-between gap-3"><div><h1 class="text-2xl font-bold">Gelombang</h1><p class="text-sm text-slate-500 mt-1">Periode pendaftaran peserta. Satu gelombang berjalan melalui tahap-tahap berikut:</p></div>
+  <button class="px-4 py-2 rounded-lg bg-brand-600 text-white text-sm font-semibold h-fit">+ Buka Gelombang Baru</button></div>
+  <div class="flex flex-wrap items-center gap-2 mt-5 text-sm font-semibold">
+    <span class="px-3 py-2 rounded-full bg-brand-600 text-white">1 · Pendaftaran</span><span>→</span>
+    <span class="px-3 py-2 rounded-full bg-white border border-slate-300">2 · Kelas - Angkatan</span><span>→</span>
+    <span class="px-3 py-2 rounded-full bg-white border border-slate-300 cursor-pointer hover:bg-slate-50" onclick="go('jadwal')">3 · Jadwal Belajar</span><span>→</span>
+    <span class="px-3 py-2 rounded-full bg-white border border-slate-300 cursor-pointer hover:bg-slate-50" onclick="go('ujian')">4 · Ujian</span><span>→</span>
+    <span class="px-3 py-2 rounded-full bg-white border border-slate-300">5 · Sertifikat</span>
+  </div>
+  <div class="grid md:grid-cols-3 gap-4 mt-6" id="gelombangCards"></div>
+</section>
+
+<!-- PESERTA -->
+<section class="page" id="page-peserta">
+  <h1 class="text-2xl font-bold">Peserta</h1><p class="text-sm text-slate-500 mt-1">2.337 peserta · 4 admin · 2.333 member · 0 member premium. Kolom inti saja; detail lengkap ada di halaman detail peserta.</p>
+  <div class="flex flex-wrap gap-3 mt-5"><input id="cariPeserta" placeholder="Cari nama peserta…" class="h-10 px-3 rounded-lg border border-slate-300 w-72 text-sm bg-white">
+  <select class="h-10 px-3 rounded-lg border border-slate-300 text-sm bg-white"><option>Gelombang: Semua</option><option>Gelombang 16</option></select>
+  <select class="h-10 px-3 rounded-lg border border-slate-300 text-sm bg-white"><option>Status: Semua</option><option>Aktif</option><option>Premium</option></select></div>
+  <div class="bg-white rounded-2xl border border-slate-200 mt-4 overflow-x-auto"><table class="w-full text-sm min-w-[760px]">
+    <thead><tr class="text-left text-xs uppercase tracking-wide text-slate-500 border-b bg-slate-50"><th class="px-4 py-3">Nama</th><th class="px-4 py-3">Gelombang</th><th class="px-4 py-3">Kelas Saat Ini</th><th class="px-4 py-3">Jenis</th><th class="px-4 py-3">Status</th><th class="px-4 py-3">Aksi</th></tr></thead>
+    <tbody id="pesertaBody"></tbody></table></div>
+</section>
+
+<!-- HASIL UJIAN -->
+<section class="page" id="page-ujian">
+  <h1 class="text-2xl font-bold">Hasil Ujian</h1><p class="text-sm text-slate-500 mt-1">Nilai ujian Harian, Pekanan, dan Akhir yang masuk dari peserta.</p>
+  <div class="flex flex-wrap gap-2 mt-5" id="ujianTabs">
+    <button data-s="semua" class="utab px-4 py-2 rounded-full text-sm font-semibold">Semua</button>
+    <button data-s="Harian" class="utab px-4 py-2 rounded-full text-sm font-semibold">Harian</button>
+    <button data-s="Pekanan" class="utab px-4 py-2 rounded-full text-sm font-semibold">Pekanan</button>
+    <button data-s="Akhir" class="utab px-4 py-2 rounded-full text-sm font-semibold">Akhir</button>
+  </div>
+  <div class="bg-white rounded-2xl border border-slate-200 mt-4 overflow-x-auto"><table class="w-full text-sm min-w-[760px]">
+    <thead><tr class="text-left text-xs uppercase tracking-wide text-slate-500 border-b bg-slate-50"><th class="px-4 py-3">Peserta</th><th class="px-4 py-3">Jenis Ujian</th><th class="px-4 py-3">Materi</th><th class="px-4 py-3 text-right">Nilai</th><th class="px-4 py-3">Predikat</th><th class="px-4 py-3">Keterangan</th></tr></thead>
+    <tbody id="ujianBody"></tbody></table></div>
+</section>
+
+<!-- PREMIUM -->
+<section class="page" id="page-premium">
+  <h1 class="text-2xl font-bold">Langganan &amp; Pembayaran Premium</h1>
+  <p class="text-sm text-slate-500 mt-1">Verifikasi pembayaran paket premium, lalu peserta mendapat akses ebook dan klaim buku gratis.</p>
+  <div class="bg-white rounded-2xl border border-slate-200 mt-6 p-10 text-center">
+    <div class="text-5xl">⭐</div>
+    <h2 class="font-bold text-lg mt-3">Belum ada langganan premium</h2>
+    <p class="text-sm text-slate-500 max-w-md mx-auto mt-2">Paket aktif saat ini: 1 bulan · Rp99.000 · stok buku gratis 100. Member premium masih 0, jadi belum ada pembayaran yang perlu diverifikasi.</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-5 text-sm font-semibold">
+      <span class="px-3 py-2 rounded-full bg-emerald-100 text-emerald-800">✓ 1 · Paket dibuat</span><span class="py-2">→</span>
+      <span class="px-3 py-2 rounded-full bg-slate-100">2 · Peserta berlangganan</span><span class="py-2">→</span>
+      <span class="px-3 py-2 rounded-full bg-slate-100">3 · Verifikasi pembayaran</span><span class="py-2">→</span>
+      <span class="px-3 py-2 rounded-full bg-slate-100">4 · Ebook &amp; kirim buku</span>
+    </div>
+    <button class="mt-6 px-4 py-2 rounded-lg bg-brand-600 text-white text-sm font-semibold">Lihat Paket Premium</button>
+  </div>
+</section>
+
+
+<section class="page" id="page-generik">
+  <div class="flex flex-wrap justify-between gap-3"><div><h1 class="text-2xl font-bold" id="gTitle"></h1><p class="text-sm text-slate-500 mt-1" id="gDesc"></p></div>
+  <button id="gBtn" class="px-4 py-2 rounded-lg bg-brand-600 text-white text-sm font-semibold h-fit"></button></div>
+  <div id="gExtra" class="mt-5"></div>
+  <div class="flex flex-wrap gap-3 mt-5"><input placeholder="Cari…" class="h-10 px-3 rounded-lg border border-slate-300 w-64 text-sm bg-white">
+  <select class="h-10 px-3 rounded-lg border border-slate-300 text-sm bg-white"><option>Filter: Semua</option></select></div>
+  <div class="bg-white rounded-2xl border border-slate-200 mt-4 overflow-x-auto"><table class="w-full text-sm min-w-[720px]">
+    <thead><tr id="gHead" class="text-left text-xs uppercase tracking-wide text-slate-500 border-b bg-slate-50"></tr></thead>
+    <tbody id="gBody"></tbody></table></div>
+  <p id="gNote" class="text-xs text-slate-500 mt-3"></p>
+</section>
+<div class="bg-amber-50 border border-amber-200 text-amber-900 rounded-2xl p-4 mt-8 text-sm">
+  <b>Mockup konsep</b> — nama peserta contoh fiktif; angka ringkasan mengikuti data saat review.
+  Semua menu di sidebar kini bisa diklik: halaman utama dibuat penuh, halaman lain memakai pola daftar yang sama dengan kolom inti dan keterangan fungsinya.
+</div>
+</main>
+</div>
+<script>
+function go(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='page-'+id));
+  document.querySelectorAll('.navlink').forEach(a=>a.classList.toggle('active',a.dataset.page===id));
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('.navlink').forEach(a=>a.onclick=()=>go(a.dataset.page));
+function bars(el,vals,color){document.getElementById(el).innerHTML=vals.map(v=>`<div title="${v}" class="flex-1 rounded-t ${color}" style="height:${Math.max(6,v/Math.max(...vals)*100)}%"></div>`).join('')}
+bars('chart1',[42,55,48,63,70,58,66,74,69,80,76,84],'bg-brand-600');
+bars('chart2',[18,24,31,42,74,55,48,39,44,36,28,22],'bg-emerald-500');
+const badge=s=>({'Sekarang':'bg-emerald-100 text-emerald-800','Berikutnya':'bg-blue-100 text-blue-800','Selesai':'bg-slate-100 text-slate-600','Lulus':'bg-emerald-100 text-emerald-800','Cumlaude':'bg-amber-100 text-amber-800','Baik':'bg-blue-100 text-blue-800','Cukup':'bg-slate-100 text-slate-700'}[s]||'bg-slate-100 text-slate-700');
+const jadwal=[
+ ['31 Des 2026','BISI 1 — Pertemuan 12','Gelombang 16',11,'Sekarang'],
+ ['02 Jan 2027','BISI 1 — Pertemuan 13','Gelombang 16',11,'Berikutnya'],
+ ['02 Jan 2027','BISI 3 — Pertemuan 8','Gelombang 15',23,'Berikutnya'],
+ ['29 Des 2026','BISI 1 — Pertemuan 11','Gelombang 16',11,'Selesai'],
+ ['28 Des 2026','BISI 5 — Pertemuan 20','Gelombang 14',31,'Selesai']];
+let jtab='semua';
+function renderJadwal(){
+  document.querySelectorAll('.jtab').forEach(b=>b.className='jtab px-4 py-2 rounded-full text-sm font-semibold '+(b.dataset.s===jtab?'bg-brand-600 text-white':'bg-white border border-slate-300'));
+  document.getElementById('jadwalBody').innerHTML=jadwal.filter(r=>jtab==='semua'||r[4]===jtab).map(r=>`<tr class="border-b border-slate-100 hover:bg-slate-50"><td class="px-4 py-3">${r[0]}</td><td class="px-4 py-3 font-semibold">${r[1]}</td><td class="px-4 py-3">${r[2]}</td><td class="px-4 py-3 text-right">${r[3]}</td><td class="px-4 py-3"><span class="px-2 py-1 rounded-full text-xs font-bold ${badge(r[4])}">${r[4]}</span></td><td class="px-4 py-3"><button class="text-brand-700 font-semibold hover:underline">Ubah</button></td></tr>`).join('');
+}
+document.querySelectorAll('.jtab').forEach(b=>b.onclick=()=>{jtab=b.dataset.s;renderJadwal()});renderJadwal();
+const gelombang=[['Gelombang 16','November 2026',11,'Pendaftaran / berjalan',true],['Gelombang 15','September 2026',23,'Berjalan',false],['Gelombang 14','Juli 2026',47,'Selesai',false]];
+document.getElementById('gelombangCards').innerHTML=gelombang.map(g=>`<div class="bg-white rounded-2xl border ${g[4]?'border-brand-600 ring-2 ring-brand-100':'border-slate-200'} p-5"><div class="flex justify-between"><b>${g[0]}</b>${g[4]?'<span class="px-2 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">Default</span>':''}</div><p class="text-sm text-slate-500 mt-1">${g[1]} · ${g[2]} peserta</p><p class="text-sm mt-3">Tahap: <b>${g[3]}</b></p><button class="mt-4 text-sm font-semibold text-brand-700 hover:underline">Kelola gelombang →</button></div>`).join('');
+const peserta=[['Ahmad Contoh','Gelombang 16','BISI1','Member','Aktif'],['Siti Contoh','Gelombang 16','BISI1','Member','Aktif'],['Budi Contoh','Gelombang 15','BISI3','Member','Aktif'],['Dewi Contoh','Gelombang 14','BISI5','Member','Aktif'],['Rina Contoh','Gelombang 16','BISI1','Member','Aktif']];
+function renderPeserta(){
+  const q=document.getElementById('cariPeserta').value.toLowerCase();
+  document.getElementById('pesertaBody').innerHTML=peserta.filter(p=>p[0].toLowerCase().includes(q)).map(p=>`<tr class="border-b border-slate-100 hover:bg-slate-50"><td class="px-4 py-3 font-semibold">${p[0]}</td><td class="px-4 py-3">${p[1]}</td><td class="px-4 py-3">${p[2]}</td><td class="px-4 py-3">${p[3]}</td><td class="px-4 py-3"><span class="px-2 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">${p[4]}</span></td><td class="px-4 py-3"><button class="text-brand-700 font-semibold hover:underline">Detail</button></td></tr>`).join('');
+}
+document.getElementById('cariPeserta').oninput=renderPeserta;renderPeserta();
+const ujian=[['Ahmad Contoh','Pekanan','BISI 1',92,'Cumlaude','Lulus'],['Siti Contoh','Pekanan','BISI 1',85,'Baik','Lulus'],['Budi Contoh','Harian','BISI 3',78,'Baik','Lulus'],['Dewi Contoh','Akhir','BISI 5',88,'Baik','Lulus'],['Rina Contoh','Harian','BISI 1',70,'Cukup','Lulus']];
+let utab='semua';
+function renderUjian(){
+  
+const halaman={
+ linkhari:{t:'Link Hari Ini',d:'Pintas mengambil link materi dan ujian hari berjalan per grup/kelas.',b:'',cols:['Grup / Kelas','Urutan','Materi','Aksi'],rows:[['BISI1 · Gelombang 16','Pertemuan 12','Aqidah — Iman kepada Allah','Salin Link'],['BISI3 · Gelombang 15','Ujian Pekanan','Fiqih — Thaharah','Salin Link'],['BISI5 · Gelombang 14','Ujian Akhir','Manhaj — Prinsip Dasar','Salin Link']],note:'⚠ Di aplikasi asli halaman Link Materi Harian saat ini error 500 dan perlu diperbaiki developer; ini rancangan tampilannya setelah berfungsi.',extra:'<div class="bg-rose-50 border border-rose-200 text-rose-900 rounded-2xl p-4 text-sm"><b>Halaman asli sedang bermasalah.</b> Admin perlu tahu ini dari dasbor, bukan menemukannya saat membuka menu.</div>'},
+ jadwalujian:{t:'Jadwal Ujian',d:'Mengatur jadwal ujian Harian, Pekanan, dan Akhir per angkatan.',b:'+ Buat Jadwal Ujian',cols:['Jenis Ujian','Urutan','Tanggal & Jam','Angkatan','Status'],rows:[['Pekanan','3','03 Jan 2027 · 19.30','BISI1',badge('Berikutnya')],['Akhir','1','10 Jan 2027 · 09.00','BISI5',badge('Berikutnya')],['Harian','12','31 Des 2026 · 20.00','BISI1',badge('Sekarang')]],note:'Status Akan datang / Hari ini / Selesai diturunkan dari tanggal — di aplikasi asli belum ada kolom status.'},
+ sertifikat:{t:'Sertifikat Peserta',d:'Sertifikat yang sudah diterbitkan untuk peserta yang lulus.',b:'',cols:['Peserta','Kelas / Angkatan','No. Sertifikat','Tanggal Terbit','Aksi'],rows:[['Ahmad Contoh','BISI1','SRT-2026-001','20 Des 2026','Unduh'],['Dewi Contoh','BISI5','SRT-2026-002','18 Des 2026','Unduh']],note:'Kolom teknis (Ujian id, Code, berkas tanda tangan) disembunyikan; templat sertifikat menjadi tab terpisah di halaman ini.'},
+ kelas:{t:'Kelas - Angkatan',d:'Kelas yang berjalan beserta gelombang dan roadmap-nya.',b:'+ Buat Kelas',cols:['Nama Kelas','Gelombang','Roadmap','Peserta','Status'],rows:[['BISI1','Gelombang 16','Wajib','11',badge('Sekarang')],['BISI3','Gelombang 15','Wajib','23',badge('Sekarang')],['BISI5','Gelombang 14','Wajib','31',badge('Selesai')]],note:''},
+ grup:{t:'Grup',d:'Grup peserta yang terhubung ke gelombang/kelas.',b:'+ Buat Grup',cols:['Nama Grup','Gelombang / Kelas','Peserta','Aksi'],rows:[['Struktur HASMI','—','189','Link · Ubah']],note:''},
+ struktur:{t:'Struktur',d:'Struktur pengurus/pengelola yang ditampilkan di aplikasi.',b:'+ Tambah Struktur',cols:['Nama','Peran / Jabatan','Urutan Tampil','Aksi'],rows:[['Contoh Pengurus','Ketua','1','Ubah'],['Contoh Pengurus 2','Sekretaris','2','Ubah']],note:'Halaman ini di aplikasi asli tidak punya pencarian; di mockup pencarian ditambahkan.'},
+ roadmap:{t:'Roadmap',d:'Kurikulum dan urutan materi per program belajar.',b:'+ Buat Roadmap',cols:['Nama Roadmap','Jumlah Materi','Keterangan','Aksi'],rows:[['Wajib','19','Kurikulum utama BISI','Detail · Buat Jadwal'],['Struktur HASMI','3','Materi khusus struktur','Detail · Buat Jadwal']],note:'Detail roadmap: daftar materi bernomor dengan tombol Tambah Materi dan Buat Jadwal dari roadmap.'},
+ materi:{t:'Materi',d:'Bank materi belajar yang dipakai roadmap dan jadwal.',b:'+ Buat Materi',cols:['Judul Materi','Kategori','Pertemuan','Frekuensi','Status'],rows:[['BISI 1 — Aqidah Dasar','Aqidah','12','Sepekan 3x',badge('Sekarang')],['BISI 3 — Fiqih Ibadah','Fiqih','20','Sepekan 2x',badge('Sekarang')],['BISI 5 — Manhaj','Manhaj','16','Sepekan 2x',badge('Sekarang')]],note:'31 materi · 8–35 pertemuan · frekuensi Sepekan 2x–6x.'},
+ kategori:{t:'Kategori Materi',d:'Pengelompokan materi per bidang kajian.',b:'+ Tambah Kategori',cols:['Nama Kategori','Keterangan','Jumlah Materi','Aksi'],rows:[['Aqidah','—','—','Ubah'],['Fiqih','—','—','Ubah'],['Manhaj','—','—','Ubah'],['Adab','—','—','Ubah'],['Al-Quran','—','—','Ubah']],note:''},
+ jenisujian:{t:'Jenis Ujian',d:'Definisi jenis ujian yang dipakai jadwal dan hasil ujian.',b:'+ Tambah Jenis Ujian',cols:['Nama Jenis Ujian','Keterangan','Aksi'],rows:[['Harian','Ujian tiap pertemuan','Ubah'],['Pekanan','Ujian tiap pekan','Ubah'],['Akhir','Ujian akhir materi','Ubah']],note:'Halaman kecil — bisa digabung sebagai pengaturan di bawah Kurikulum.'},
+ klaim:{t:'Klaim & Pengiriman Buku',d:'Memproses klaim buku gratis member premium dan pengirimannya.',b:'',cols:['Member','Buku','Tanggal Klaim','Status','No. Resi'],rows:[],note:'Saat ini kosong karena member premium masih 0. Klaim masuk dari member, jadi tidak ada tombol Buat.',extra:'<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center"><div class="text-4xl">📦</div><b class="block mt-2">Belum ada klaim buku</b><p class="text-sm text-slate-500 mt-1">Klaim muncul di sini setelah member premium mengajukan buku gratis.</p></div>'},
+ buku:{t:'Buku Gratis & Ebook',d:'Katalog buku fisik gratis dan ebook pendamping untuk member premium.',b:'+ Tambah Buku / Ebook',cols:['Judul','Jenis','Materi Terkait','Status'],rows:[['Buku Contoh','Buku fisik','—','Tersedia · stok 100']],note:'Ebook materi saat ini masih kosong; form-nya memakai unggah PDF dan toggle Tersedia.'},
+ paket:{t:'Paket Premium',d:'Paket langganan premium yang dijual ke peserta.',b:'+ Buat Paket',cols:['Nama Paket','Durasi','Harga','Status'],rows:[['Premium 1 Bulan','1 bulan','Rp99.000','Tersedia']],note:'Pasangan halaman Langganan & Pembayaran: paket dibuat di sini, pembayaran diverifikasi di sana.'},
+ pengaturan:{t:'Pengaturan',d:'Pengaturan umum aplikasi, dikelompokkan agar mudah dicari.',b:'',cols:['Kelompok','Pengaturan','Nilai','Aksi'],rows:[['Pendaftaran','Tanggal buka / tutup pendaftaran','—','Ubah'],['Pengingat','Jam pengingat Telegram','—','Ubah'],['Premium','Aktifkan fitur premium','Aktif','Ubah'],['Tampilan','Logo & pengumuman','—','Ubah']],note:'Di aplikasi asli berupa tabel kunci–nilai mentah; di mockup dikelompokkan dengan label manusiawi.'},
+ banner:{t:'Banner & Halaman Info',d:'Banner promosi dan halaman statis (donasi, panduan, jadwal ujian).',b:'+ Buat Banner / Halaman',cols:['Judul','Jenis','Alamat / Tautan','Status'],rows:[['Banner Contoh','Banner','—','Aktif'],['Panduan Peserta','Halaman info','/panduan','Aktif'],['Donasi','Halaman info','/donasi','Aktif']],note:'Sebagian gambar banner/templat di aplikasi asli gagal dimuat saat review.'},
+ pantau:{t:'Pantau Pengiriman',d:'Memantau email dan notifikasi yang menunggu terkirim atau gagal.',b:'',cols:['Jenis Pengiriman','Tujuan','Waktu','Status','Aksi'],rows:[['Email pengingat','peserta•••@•••','31 Des 2026 pagi','<span class="px-2 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800">Gagal</span>','Kirim Ulang'],['Email pengingat','peserta•••@•••','31 Des 2026 pagi','<span class="px-2 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800">Gagal</span>','Kirim Ulang']],note:'Pengganti menu Antrian & Antrian Gagal: istilah teknis (queue, job, payload) disembunyikan dari pengguna awam.',extra:'<div class="grid sm:grid-cols-3 gap-4"><div class="bg-white rounded-2xl border border-slate-200 p-5"><div class="text-2xl font-bold">0</div><p class="text-sm text-slate-500">Menunggu terkirim</p></div><div class="bg-white rounded-2xl border border-slate-200 p-5"><div class="text-2xl font-bold">—</div><p class="text-sm text-slate-500">Terkirim hari ini</p></div><div class="bg-white rounded-2xl border border-rose-200 p-5"><div class="text-2xl font-bold text-rose-600">Banyak</div><p class="text-sm text-slate-500">Gagal terkirim hari ini</p></div></div>'},
+};
+const goAsli=go;
+go=function(id){
+  if(halaman[id]){
+    const h=halaman[id];
+    document.getElementById('gTitle').textContent=h.t;
+    document.getElementById('gDesc').textContent=h.d;
+    const btn=document.getElementById('gBtn');btn.textContent=h.b;btn.style.display=h.b?'':'none';
+    document.getElementById('gExtra').innerHTML=h.extra||'';
+    document.getElementById('gHead').innerHTML=h.cols.map(c=>`<th class="px-4 py-3">${c}</th>`).join('');
+    document.getElementById('gBody').innerHTML=h.rows.length?h.rows.map(r=>`<tr class="border-b border-slate-100 hover:bg-slate-50">${r.map((c,i)=>`<td class="px-4 py-3 ${i===0?'font-semibold':''}">${c}</td>`).join('')}</tr>`).join(''):'<tr><td colspan="'+h.cols.length+'" class="px-4 py-8 text-center text-slate-400">Belum ada data.</td></tr>';
+    document.getElementById('gNote').textContent=h.note||'';
+    goAsli('generik');
+    document.querySelectorAll('.navlink').forEach(a=>a.classList.toggle('active',a.dataset.page===id));
+  } else goAsli(id);
+};
+document.querySelectorAll('.navlink').forEach(a=>a.onclick=()=>go(a.dataset.page));
+
+document.querySelectorAll('.utab').forEach(b=>b.className='utab px-4 py-2 rounded-full text-sm font-semibold '+(b.dataset.s===utab?'bg-brand-600 text-white':'bg-white border border-slate-300'));
+  document.getElementById('ujianBody').innerHTML=ujian.filter(r=>utab==='semua'||r[1]===utab).map(r=>`<tr class="border-b border-slate-100 hover:bg-slate-50"><td class="px-4 py-3 font-semibold">${r[0]}</td><td class="px-4 py-3">${r[1]}</td><td class="px-4 py-3">${r[2]}</td><td class="px-4 py-3 text-right font-bold">${r[3]}</td><td class="px-4 py-3"><span class="px-2 py-1 rounded-full text-xs font-bold ${badge(r[4])}">${r[4]}</span></td><td class="px-4 py-3"><span class="px-2 py-1 rounded-full text-xs font-bold ${badge(r[5])}">${r[5]}</span></td></tr>`).join('');
+}
+
+const halaman={
+ linkhari:{t:'Link Hari Ini',d:'Pintas mengambil link materi dan ujian hari berjalan per grup/kelas.',b:'',cols:['Grup / Kelas','Urutan','Materi','Aksi'],rows:[['BISI1 · Gelombang 16','Pertemuan 12','Aqidah — Iman kepada Allah','Salin Link'],['BISI3 · Gelombang 15','Ujian Pekanan','Fiqih — Thaharah','Salin Link'],['BISI5 · Gelombang 14','Ujian Akhir','Manhaj — Prinsip Dasar','Salin Link']],note:'⚠ Di aplikasi asli halaman Link Materi Harian saat ini error 500 dan perlu diperbaiki developer; ini rancangan tampilannya setelah berfungsi.',extra:'<div class="bg-rose-50 border border-rose-200 text-rose-900 rounded-2xl p-4 text-sm"><b>Halaman asli sedang bermasalah.</b> Admin perlu tahu ini dari dasbor, bukan menemukannya saat membuka menu.</div>'},
+ jadwalujian:{t:'Jadwal Ujian',d:'Mengatur jadwal ujian Harian, Pekanan, dan Akhir per angkatan.',b:'+ Buat Jadwal Ujian',cols:['Jenis Ujian','Urutan','Tanggal & Jam','Angkatan','Status'],rows:[['Pekanan','3','03 Jan 2027 · 19.30','BISI1',badge('Berikutnya')],['Akhir','1','10 Jan 2027 · 09.00','BISI5',badge('Berikutnya')],['Harian','12','31 Des 2026 · 20.00','BISI1',badge('Sekarang')]],note:'Status Akan datang / Hari ini / Selesai diturunkan dari tanggal — di aplikasi asli belum ada kolom status.'},
+ sertifikat:{t:'Sertifikat Peserta',d:'Sertifikat yang sudah diterbitkan untuk peserta yang lulus.',b:'',cols:['Peserta','Kelas / Angkatan','No. Sertifikat','Tanggal Terbit','Aksi'],rows:[['Ahmad Contoh','BISI1','SRT-2026-001','20 Des 2026','Unduh'],['Dewi Contoh','BISI5','SRT-2026-002','18 Des 2026','Unduh']],note:'Kolom teknis (Ujian id, Code, berkas tanda tangan) disembunyikan; templat sertifikat menjadi tab terpisah di halaman ini.'},
+ kelas:{t:'Kelas - Angkatan',d:'Kelas yang berjalan beserta gelombang dan roadmap-nya.',b:'+ Buat Kelas',cols:['Nama Kelas','Gelombang','Roadmap','Peserta','Status'],rows:[['BISI1','Gelombang 16','Wajib','11',badge('Sekarang')],['BISI3','Gelombang 15','Wajib','23',badge('Sekarang')],['BISI5','Gelombang 14','Wajib','31',badge('Selesai')]],note:''},
+ grup:{t:'Grup',d:'Grup peserta yang terhubung ke gelombang/kelas.',b:'+ Buat Grup',cols:['Nama Grup','Gelombang / Kelas','Peserta','Aksi'],rows:[['Struktur HASMI','—','189','Link · Ubah']],note:''},
+ struktur:{t:'Struktur',d:'Struktur pengurus/pengelola yang ditampilkan di aplikasi.',b:'+ Tambah Struktur',cols:['Nama','Peran / Jabatan','Urutan Tampil','Aksi'],rows:[['Contoh Pengurus','Ketua','1','Ubah'],['Contoh Pengurus 2','Sekretaris','2','Ubah']],note:'Halaman ini di aplikasi asli tidak punya pencarian; di mockup pencarian ditambahkan.'},
+ roadmap:{t:'Roadmap',d:'Kurikulum dan urutan materi per program belajar.',b:'+ Buat Roadmap',cols:['Nama Roadmap','Jumlah Materi','Keterangan','Aksi'],rows:[['Wajib','19','Kurikulum utama BISI','Detail · Buat Jadwal'],['Struktur HASMI','3','Materi khusus struktur','Detail · Buat Jadwal']],note:'Detail roadmap: daftar materi bernomor dengan tombol Tambah Materi dan Buat Jadwal dari roadmap.'},
+ materi:{t:'Materi',d:'Bank materi belajar yang dipakai roadmap dan jadwal.',b:'+ Buat Materi',cols:['Judul Materi','Kategori','Pertemuan','Frekuensi','Status'],rows:[['BISI 1 — Aqidah Dasar','Aqidah','12','Sepekan 3x',badge('Sekarang')],['BISI 3 — Fiqih Ibadah','Fiqih','20','Sepekan 2x',badge('Sekarang')],['BISI 5 — Manhaj','Manhaj','16','Sepekan 2x',badge('Sekarang')]],note:'31 materi · 8–35 pertemuan · frekuensi Sepekan 2x–6x.'},
+ kategori:{t:'Kategori Materi',d:'Pengelompokan materi per bidang kajian.',b:'+ Tambah Kategori',cols:['Nama Kategori','Keterangan','Jumlah Materi','Aksi'],rows:[['Aqidah','—','—','Ubah'],['Fiqih','—','—','Ubah'],['Manhaj','—','—','Ubah'],['Adab','—','—','Ubah'],['Al-Quran','—','—','Ubah']],note:''},
+ jenisujian:{t:'Jenis Ujian',d:'Definisi jenis ujian yang dipakai jadwal dan hasil ujian.',b:'+ Tambah Jenis Ujian',cols:['Nama Jenis Ujian','Keterangan','Aksi'],rows:[['Harian','Ujian tiap pertemuan','Ubah'],['Pekanan','Ujian tiap pekan','Ubah'],['Akhir','Ujian akhir materi','Ubah']],note:'Halaman kecil — bisa digabung sebagai pengaturan di bawah Kurikulum.'},
+ klaim:{t:'Klaim & Pengiriman Buku',d:'Memproses klaim buku gratis member premium dan pengirimannya.',b:'',cols:['Member','Buku','Tanggal Klaim','Status','No. Resi'],rows:[],note:'Saat ini kosong karena member premium masih 0. Klaim masuk dari member, jadi tidak ada tombol Buat.',extra:'<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center"><div class="text-4xl">📦</div><b class="block mt-2">Belum ada klaim buku</b><p class="text-sm text-slate-500 mt-1">Klaim muncul di sini setelah member premium mengajukan buku gratis.</p></div>'},
+ buku:{t:'Buku Gratis & Ebook',d:'Katalog buku fisik gratis dan ebook pendamping untuk member premium.',b:'+ Tambah Buku / Ebook',cols:['Judul','Jenis','Materi Terkait','Status'],rows:[['Buku Contoh','Buku fisik','—','Tersedia · stok 100']],note:'Ebook materi saat ini masih kosong; form-nya memakai unggah PDF dan toggle Tersedia.'},
+ paket:{t:'Paket Premium',d:'Paket langganan premium yang dijual ke peserta.',b:'+ Buat Paket',cols:['Nama Paket','Durasi','Harga','Status'],rows:[['Premium 1 Bulan','1 bulan','Rp99.000','Tersedia']],note:'Pasangan halaman Langganan & Pembayaran: paket dibuat di sini, pembayaran diverifikasi di sana.'},
+ pengaturan:{t:'Pengaturan',d:'Pengaturan umum aplikasi, dikelompokkan agar mudah dicari.',b:'',cols:['Kelompok','Pengaturan','Nilai','Aksi'],rows:[['Pendaftaran','Tanggal buka / tutup pendaftaran','—','Ubah'],['Pengingat','Jam pengingat Telegram','—','Ubah'],['Premium','Aktifkan fitur premium','Aktif','Ubah'],['Tampilan','Logo & pengumuman','—','Ubah']],note:'Di aplikasi asli berupa tabel kunci–nilai mentah; di mockup dikelompokkan dengan label manusiawi.'},
+ banner:{t:'Banner & Halaman Info',d:'Banner promosi dan halaman statis (donasi, panduan, jadwal ujian).',b:'+ Buat Banner / Halaman',cols:['Judul','Jenis','Alamat / Tautan','Status'],rows:[['Banner Contoh','Banner','—','Aktif'],['Panduan Peserta','Halaman info','/panduan','Aktif'],['Donasi','Halaman info','/donasi','Aktif']],note:'Sebagian gambar banner/templat di aplikasi asli gagal dimuat saat review.'},
+ pantau:{t:'Pantau Pengiriman',d:'Memantau email dan notifikasi yang menunggu terkirim atau gagal.',b:'',cols:['Jenis Pengiriman','Tujuan','Waktu','Status','Aksi'],rows:[['Email pengingat','peserta•••@•••','31 Des 2026 pagi','<span class="px-2 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800">Gagal</span>','Kirim Ulang'],['Email pengingat','peserta•••@•••','31 Des 2026 pagi','<span class="px-2 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800">Gagal</span>','Kirim Ulang']],note:'Pengganti menu Antrian & Antrian Gagal: istilah teknis (queue, job, payload) disembunyikan dari pengguna awam.',extra:'<div class="grid sm:grid-cols-3 gap-4"><div class="bg-white rounded-2xl border border-slate-200 p-5"><div class="text-2xl font-bold">0</div><p class="text-sm text-slate-500">Menunggu terkirim</p></div><div class="bg-white rounded-2xl border border-slate-200 p-5"><div class="text-2xl font-bold">—</div><p class="text-sm text-slate-500">Terkirim hari ini</p></div><div class="bg-white rounded-2xl border border-rose-200 p-5"><div class="text-2xl font-bold text-rose-600">Banyak</div><p class="text-sm text-slate-500">Gagal terkirim hari ini</p></div></div>'},
+};
+const goAsli=go;
+go=function(id){
+  if(halaman[id]){
+    const h=halaman[id];
+    document.getElementById('gTitle').textContent=h.t;
+    document.getElementById('gDesc').textContent=h.d;
+    const btn=document.getElementById('gBtn');btn.textContent=h.b;btn.style.display=h.b?'':'none';
+    document.getElementById('gExtra').innerHTML=h.extra||'';
+    document.getElementById('gHead').innerHTML=h.cols.map(c=>`<th class="px-4 py-3">${c}</th>`).join('');
+    document.getElementById('gBody').innerHTML=h.rows.length?h.rows.map(r=>`<tr class="border-b border-slate-100 hover:bg-slate-50">${r.map((c,i)=>`<td class="px-4 py-3 ${i===0?'font-semibold':''}">${c}</td>`).join('')}</tr>`).join(''):'<tr><td colspan="'+h.cols.length+'" class="px-4 py-8 text-center text-slate-400">Belum ada data.</td></tr>';
+    document.getElementById('gNote').textContent=h.note||'';
+    goAsli('generik');
+    document.querySelectorAll('.navlink').forEach(a=>a.classList.toggle('active',a.dataset.page===id));
+  } else goAsli(id);
+};
+document.querySelectorAll('.navlink').forEach(a=>a.onclick=()=>go(a.dataset.page));
+
+document.querySelectorAll('.utab').forEach(b=>b.onclick=()=>{utab=b.dataset.s;renderUjian()});renderUjian();
+</script>
+</body>
+</html>
